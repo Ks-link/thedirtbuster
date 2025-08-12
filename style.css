@@ -1,0 +1,83 @@
+/*
+    Theme Name:   Dirtbuster - Nivaro Child
+    Theme URI:    https://en-ca.wordpress.org/themes/nivaro/
+    Author:       Kaleb Link
+    Author URI:   https://www.kaleblink.com/
+    Description:  Child to the nivaro theme. Created for dirtbuster.
+    Version:      1.0.0
+    License:      GNU General Public License v2 or later
+    License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+    Text Domain:  dirtbuster
+    Template:     nivaro
+    Update URI:   false
+*/
+
+:root {
+    
+}
+
+/* Header
+--------------------------------------------- */
+@media screen and (max-width: 37.5rem) {
+    img.custom-logo {
+        width: 4rem;
+        height: 4rem;
+    }
+}
+
+/* Footer
+--------------------------------------------- */
+.footer-logo {
+    width: 5rem;
+    height: 5rem;
+}
+
+
+/* Widgets
+--------------------------------------------- */
+
+
+/* Homepage
+--------------------------------------------- */
+
+@media screen and (max-width: 37.5rem) {
+    h1.h1-title {
+        font-size: 1.8rem;
+    }
+    h2 {
+        font-size: 1.6rem;
+    }
+    h3 {
+        font-size: 1.4rem;
+    }
+    div.hero-button-red,
+    div.hero-button-clear,
+    div.cta-button,
+    div.cta-button-red {
+        width: 100%;
+    }
+    .services-cols {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .service-logo-box {
+        background-color: #454745 !important;
+    }
+}
+
+
+
+/* Members Page
+--------------------------------------------- */
+
+
+/* Contact Page
+--------------------------------------------- */
+
+
+/* About Page
+--------------------------------------------- */
+
+
+/* General Styles
+--------------------------------------------- */
