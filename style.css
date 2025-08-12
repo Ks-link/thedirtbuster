@@ -28,10 +28,13 @@
 /* Footer
 --------------------------------------------- */
 .footer-logo {
-    width: 5rem;
-    height: 5rem;
+    width: 17rem;
+    padding-right: 0.625rem;
 }
-
+.quick-links-title,
+.contact-title {
+    margin-top: 1.5rem;
+}
 
 /* Widgets
 --------------------------------------------- */
